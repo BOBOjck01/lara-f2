@@ -338,3 +338,6 @@ before use — profiles are signed per `machine` + `build` and must never be ass
 If you are an Apple security engineer or a researcher coordinating disclosure, the artifacts
 in this repository (instruction offsets, model templates, and device receipts summarized in
 the docs) are intended to make every claim checkable.
+
+
+<!-- ci build trigger -->
