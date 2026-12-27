@@ -93,6 +93,7 @@ struct SettingsView: View {
                     .pickerStyle(.segmented)
                     
                     NavigationLink("Modify Offsets", destination: OffsetManagementView())
+                    NavigationLink("Kernel Offsets Probe", destination: KernelOffsetProbeView())
                 }
                 
                 Section(header: HeaderLabel(text: "Language", icon: "globe"), footer: Text("Changes take effect after restarting lara.")) {
